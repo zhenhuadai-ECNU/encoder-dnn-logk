@@ -30,7 +30,7 @@ src-test.txt     tgt-test.txt
 
 ## Installation
 
-Python 3.8 or earlier is required.
+Python <= 3.8 is required.
 
 ## Outputs
 
