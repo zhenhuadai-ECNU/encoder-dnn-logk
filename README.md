@@ -9,7 +9,7 @@ takes tokenized pollutant and oxidant molecular sequences, together with
 numerical reaction conditions, as inputs and learns their relationship
 with experimentally measured reaction kinetics.
 
-The framework supports pretrained molecular Transformer fine-tuning,
+The framework supports pretrained TP-Transformer fine-tuning,
 alternative molecular representation pooling strategies, and pH
 conditioning. Model selection is based exclusively on validation RMSE,
 followed by independent test-set evaluation. Prediction exports contain
